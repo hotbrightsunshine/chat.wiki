@@ -6,6 +6,7 @@
 La chat è uno strumento oggidì utilizzato quotidianamente da tutti che permette la comunicazione istantanea tra più utenti attraverso lo scambio di messaggi testo, audio, e video. 
 
 Il tipo di chat preso in esame in questo progetto è quello centralizzato, cioè quella composta da due parti: una parte client, usata dall’utente, che invia i messaggi al server; ed il server, appunto, che si occupa di smistare i messaggi degli utenti. Il server non è deputato all’utilizzo dell’utente dato che i messaggi sono privati e devono essere visti solo dai destinatari. 
+![chat](https://user-images.githubusercontent.com/99255376/202919042-f6f866ee-69c3-42c3-89aa-838ca62b6b9e.PNG)
 
 Per fornire un parallelismo con la realtà, consideriamo un ufficio postale. L’utente consegna all’ufficio postale la lettera, indicandone il destinatario: l’ufficio postale invia quindi la lettera, assicurandosi che sia stata recapitata. 
 
@@ -39,6 +40,8 @@ Prima di procedere con la spiegazione del progetto, è opportuno definire alcuni
 
 ### Casi d'uso
 I casi d’uso descrivono dettagliatamente cosa il sistema informatico deve essere in grado di fare. Siccome il progetto è composto da due parti, i casi d’uso sono stati divisi per client e server. Naturalmente, ad una azione del client, dovrà corrisponderne una del server, giacché sono interdipendenti. Vengono mostrati di seguito i diagrammi dei casi d’uso con le relative tabelle descrittive. 
+### Diagramma dei casi d'uso del Client
+![caso_uso_client](https://user-images.githubusercontent.com/99255376/202919115-31861f2b-0763-45cb-a195-f47bf149dfee.png)
 
 ### Tabelle casi d'uso del Client
 
@@ -99,6 +102,8 @@ Vengono elencate di seguito le tabelle dei vari casi d'uso del **Client**.
 | **Scenario alternativo** |                                                       |
 | **Postcondizioni**       | L’utente ha conoscenza dei comandi a lui disponibili. |
 
+### Diagramma dei casi d'uso del Server
+![caso_uso_server](https://user-images.githubusercontent.com/99255376/202919163-ee3cc1f0-831f-4c8f-a97c-6cf314e0f367.png)
 
 ### Tabelle casi d'uso del Server
 
