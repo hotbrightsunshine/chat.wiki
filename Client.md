@@ -14,7 +14,16 @@ Il client è suddiviso in due Thread:
 ### Metodi utilizzati
 
 #### `Client(Address, Port)`
-- Costruttore che avvia in automatico la connessione.
+- Costruttore che avvia in automatico la connessione
 - Deve inizializzare le *stream* del socket
 
-#### ``
+#### `send(Message)`
+- Metodo che serializza il messaggio e lo invia al Server
+
+### `keyboardlistener(Scanner)`
+- Metodo che legge da tastiera e lo salva in uno attributo di tipo String
+- Richiama il metodo validate() della classe Message per validare il messaggio
+- In caso sia valido il messaggio invia il messaggio con il metodo send() altrimenti stampa a schermo un errore
+
+### `stop()`
+-Metodo adibito alla chiusura della connessione
