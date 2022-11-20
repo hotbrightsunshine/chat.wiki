@@ -26,7 +26,7 @@ Il client è suddiviso in due Thread:
 - In caso sia valido il messaggio invia il messaggio con il metodo send() altrimenti stampa a schermo un errore
 
 ### `stop()`
--Metodo adibito alla chiusura della connessione
+- Metodo adibito alla chiusura della connessione
 
 ## `ReplyListener.java`
 ### Generalità 
