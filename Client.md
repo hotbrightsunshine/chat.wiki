@@ -27,3 +27,22 @@ Il client è suddiviso in due Thread:
 
 ### `stop()`
 -Metodo adibito alla chiusura della connessione
+
+## `ReplyListener.java`
+### Generalità 
+E' una classe deputata alla lettura dell'output del socket, gestisce quindi i messaggi inviati dal server in base al loro tipo
+
+### Metodi utilizzati
+
+### `ReplyListener(Client)`
+- Costruttore alla quale viene passato il Client padre che riceve il messaggio dal Server
+
+### `run()`
+- Metodo dove all'interno di un ciclo viene effettuata la gestione del messaggio tramite il metodo handle() finchè non viene chiuso il socket
+
+### `handle(Message)`
+- Metodo adibito alla lettura e gestione del messaggio da parte del Server in base al tipo di messaggio
+- Stampa il messaggio
+
+### `close()`
+- Metodo adibito alla chiusura del socket
