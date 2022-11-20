@@ -233,3 +233,4 @@ L’argomento è solo uno, ed è il contenuto del messaggio.
 |        Il nome inserito è       |       `NAME_OK`       |                             |
 | Il nome inserito non è corretto |     `NAME_NOT_OK`     |                             |
 |     L'utente non ha un nome     |      `NEED_NAME`      |                             |
+| Lista utenti connessi al server |        `LIST`         |                             |
