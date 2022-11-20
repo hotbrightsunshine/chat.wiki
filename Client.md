@@ -30,7 +30,8 @@ Il client è suddiviso in due Thread:
 
 ## `ReplyListener.java`
 ### Generalità 
-E' una classe deputata alla lettura dell'output del socket, gestisce quindi i messaggi inviati dal server in base al loro tipo
+- Riceve i messaggi dal server
+- Gestisce i messaggi ricevuti dal server in base al tipo
 
 ### Metodi utilizzati
 
