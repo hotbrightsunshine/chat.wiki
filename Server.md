@@ -13,7 +13,7 @@ Il server è suddiviso in quattro Classi:
 - Metodo per l'accettazione delle connessioni in input 
 - Accetta di continuo le connessioni creando per loro dei thread
 
-### `getusUrnames`
+### `getusUrnames()`
 - Metodo che ritorna la lista di username dei Client connessi con username validato
 - Aggiunge alla lista tutti gli username convalidati
 
