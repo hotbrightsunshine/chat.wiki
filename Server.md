@@ -6,7 +6,7 @@ Il server è suddiviso in due Classi:
 ### Generalità
 
 ### `Server(int)`
-
+- Costruttore del Server che prende in ingresso un oggetto di tipo int
 ### `accept()`
 - Metodo per l'accettazione delle connessioni in input 
 - Accetta di continuo le connessioni creando per loro dei thread
