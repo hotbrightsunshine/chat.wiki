@@ -52,6 +52,10 @@ Il server è suddiviso in quattro Classi:
 - Metodo che controlla la validità del destinatario ed invia un messaggio in base alla validazione
 - Il messaggio inviato è un'eccezione di tipo HandlerException e viene inviato in caso l'username non sia validato
 
+### `handleCommand(Message)`
+- Metodo che gestisce un comando e lo invia in caso sia valido
+- In caso il comando non sia valido stampa un messaggio di eccezione di tipo HandlerException
+
 
 ## `HandlerException`
 ### Generalità
