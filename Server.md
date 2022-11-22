@@ -1,7 +1,9 @@
 # Server
-Il server è suddiviso in due Classi:
-- 
--
+Il server è suddiviso in quattro Classi:
+- Server
+- RequestListener
+- Handler
+- HandlerException
 ## `Server`
 ### Generalità
 
@@ -32,9 +34,24 @@ Il server è suddiviso in due Classi:
 ### `sendList()`
 - Metodo che invia al Client la lista degli utenti connessi 
 
+
 ### `send()`
 - Metodo adibito all'invio del messaggio al Client
 
 ### `isAllowedToRun()`
 
 ### `setAllowedToRun(boolean)`
+
+## `Handler`
+### Generalità
+
+
+### `handleMessage(Message)`
+- Metodo che controlla la validità del destinatario ed invia un messaggio in base alla validazione
+- Il messaggio inviato è un'eccezione di tipo HandlerException e viene inviato in caso l'username non sia validato
+
+
+## `HandlerException`
+### Generalità
+- Estende la classe Exception
+- Viene utilizzata dalla classe Handler per inviare un messaggio di eccezione nei suoi metodi
