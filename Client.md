@@ -11,6 +11,7 @@ Il client è suddiviso in due Thread:
 - Parsa il Pojo Message in una stringa JSON
 - Spedisce il messaggio validato JSON sul canale di Output del Socket
 - Ha un metodo per arrestare l'esecuzione
+- Implementa la libreria JavaFX
 ### Metodi utilizzati
 
 #### `Client(Address, Port)`
