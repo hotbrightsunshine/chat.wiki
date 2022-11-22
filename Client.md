@@ -1,5 +1,5 @@
 # Client
-Il client è suddiviso in due Thread:
+Il client è suddiviso in due Classi:
 - Uno per la **lettura da tastiera** e l'invio di comandi/messaggi al server (**`Client.java`**)
 - Uno per la **lettura dal canale di socket** e la gestione dei messaggi dal server (**`ReplyListener.java`**)
 
