@@ -20,8 +20,9 @@ Il server è suddiviso in quattro Classi:
 ## `RequestListener`
 ### Generalità
 
-### `RequestListener(Server,Socket)`
 
+
+### `RequestListener(Server,Socket)`
 ### `run()`
 - Metodo che gestisce la comunicazione tra Client e Server
 - Inizialmente richiede l'username al Client appena connesso
@@ -44,7 +45,8 @@ Il server è suddiviso in quattro Classi:
 
 ## `Handler`
 ### Generalità
-
+- Contiene tutti i metodi necessari per l'inoltro e la gestione dei messaggi
+- I metodi vengono richiamati dalla Classe RequestListener
 
 ### `handleMessage(Message)`
 - Metodo che controlla la validità del destinatario ed invia un messaggio in base alla validazione
