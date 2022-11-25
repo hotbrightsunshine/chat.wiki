@@ -120,7 +120,7 @@ Vengono elencate di seguito le tabelle dei vari casi d'uso del **Server**.
 | **Postcondizioni**       | Il nuovo nome scelto dall’utente è alla fine assegnato.                                                                                                                                 |
 
 
-| **Caso d'uso**           | Associa ad ogni utente un nickname                                                                                    |
+| **Caso d'uso**           | Riceve i messaggi dal client e li invia al proprio destinatario                                                                                   |
 |--------------------------|-----------------------------------------------------------------------------------------------------------------------|
 | **Attori**               | Server                                                                                                                |
 | **Precondizioni**        | Il server riceve un messaggio di tipo messaggio con un destinatario valido, presente nella lista dei client connessi. |
