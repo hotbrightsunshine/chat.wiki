@@ -94,13 +94,6 @@ Vengono elencate di seguito le tabelle dei vari casi d'uso del **Client**.
 | **Postcondizioni**       | Le modifiche richieste dal comando sono soddisfatte.                                                                   |
 
 
-| **Caso d'uso**           | Visualizza i comandi disponibili                      |
-|--------------------------|-------------------------------------------------------|
-| **Attori**               | Client                                                |
-| **Precondizioni**        |                                                       |
-| **Scenario principale**  | Visualizza i comandi disponibili all’utente.          |
-| **Scenario alternativo** |                                                       |
-| **Postcondizioni**       | L’utente ha conoscenza dei comandi a lui disponibili. |
 
 ### Diagramma dei casi d'uso del Server
 ![caso_uso_server](https://user-images.githubusercontent.com/99255376/202919163-ee3cc1f0-831f-4c8f-a97c-6cf314e0f367.png)
