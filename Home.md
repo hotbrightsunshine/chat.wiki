@@ -210,8 +210,8 @@ Chiaramente, i campi avranno valori diversi a seconda del messaggio inviato dall
 |    Disconnessione   |    `DISCONNECT`    |               |
 
 qualche esempio:
-- `{“from”:”A”, “to”:”server”, “type”:”COMMAND”, “args”:{“CHANGE_NAME”, “nikola21”}}`
-- `{“from”:”A”, “to”:”server”, “type”:”COMMAND”, “args”:{“DISCONNECT”,}}`
+- `{“type”:”COMMAND”, “from”:”A”, “to”:”server”, “args”:[“CHANGE_NAME”, “nikola21”]}`
+- `{“type”:”COMMAND”, “from”:”A”, “to”:”server”, “args”:[“DISCONNECT”,]}`
 
 ### Il comando di cambio nome: alcuni dettagli
 È importante sottolineare alcune cose sul comando di cambio nome. Innanzitutto, nessun utente può scegliere un nome uguale a `“everyone”` in quanto è riservato all’inoltro di messaggi in broadcast. 
