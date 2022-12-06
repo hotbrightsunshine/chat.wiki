@@ -1,4 +1,4 @@
-# Cartella Utils
+
 ## `Generalità`
  - Questa cartella si trova sia nel Client che nel Server
  - La cartella Utils è una cartella contenente varie classi adibite alla conformazione del Messaggio
