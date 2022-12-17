@@ -6,6 +6,8 @@ Al lettore viene consigliato di leggere il documento seguendo questo indice.
 
 - [Generalità sul progetto](https://github.com/hotbrightsunshine/chat/wiki/Generalit%C3%A0-sul-progetto) - Questa pagina contiene alcune definizioni e informazioni propedeutiche all'analisi del codice.
 - [Casi d'uso](https://github.com/hotbrightsunshine/chat/wiki/Casi-d'uso) - Questa pagina contiene le informazioni relative ai casi d'uso delle entità del progetto.
+- [Diagrammi delle classi](https://hotbrightsunshine.github.io/chat/) - Questa pagina contiene i diagrammi delle classi.
+- [Scelte progettuali]() - Questa pagina specifica e spiega alcune scelte progettuali, come la struttura dei messaggi, il motivo di alcune classi.
 
 # Cosa è una chat?
 
