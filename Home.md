@@ -1,5 +1,3 @@
-
-![52871](https://user-images.githubusercontent.com/99255376/202918172-40b4861a-a130-43b5-8b5a-315147d465b3.jpg)
 # Progetto Chat
 ## Introduzione
 ### Cosa è una chat? 
