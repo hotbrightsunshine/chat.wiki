@@ -4,8 +4,8 @@ Benvenuto nella pagina principale della documentazione GitHub del progetto Chat.
 
 Al lettore viene consigliato di leggere il documento seguendo questo indice.
 
-- [Generalità sul progetto](./Generalit%C3%A0%20sul%20progetto.md) - Questa pagina contiene alcune definizioni e informazioni propedeutiche all'analisi del codice. 
-- [Casi d'uso](Casi%20d'uso.md) - Questa pagina contiene le informazioni relative ai casi d'uso delle entità del progetto.
+- [Generalità sul progetto](https://github.com/hotbrightsunshine/chat/wiki/Generalit%C3%A0-sul-progetto) - Questa pagina contiene alcune definizioni e informazioni propedeutiche all'analisi del codice.
+- [Casi d'uso](https://github.com/hotbrightsunshine/chat/wiki/Casi-d'uso) - Questa pagina contiene le informazioni relative ai casi d'uso delle entità del progetto.
 
 # Cosa è una chat?
 
