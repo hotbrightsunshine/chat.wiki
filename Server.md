@@ -61,3 +61,11 @@ Il server è suddiviso in quattro Classi:
 ### Generalità
 - Estende la classe Exception
 - Viene utilizzata dalla classe Handler per inviare un messaggio di eccezione nei suoi metodi
+
+## `Cartella Log`
+### Generalità
+La cartella log è una cartella contenente due classi adibite alla gestione del registro del server
+
+### `LogType.java`
+- 
+-
