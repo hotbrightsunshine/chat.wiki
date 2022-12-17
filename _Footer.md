@@ -1,1 +1,1 @@
-Chat's documentation and wiki was made with &<3; by Davide, Lorenzo and Francesco. 
+Chat's documentation and wiki was made with ♥ by Davide, Lorenzo and Francesco. 
