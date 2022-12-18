@@ -89,7 +89,7 @@ e situate in una cartella nominata `exceptions`, esse vengono scaturite per erro
 Oltre a gestire gli errori il Server comunica all'utente gli eventi nel Socket salvandosi l'orario e ciò che è accaduto, possono accadere tre avvenimenti: 
 `Warning` - in caso ci sia un problema serio
 `INFO` - che rappresenta l'informazione di ciò che ha eseguito il Client
-`ERROR` - in caso avvenga un errore da sistemare
+`ERROR` - in caso avvenga un errore da sistemare.
 # Meccanismi di smistamento dei messaggi
 Il Server 
 # Alcune problematiche  
