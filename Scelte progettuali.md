@@ -84,8 +84,9 @@ un socket ad ogni Client che richiede la connessione.
 In questa maniera si avvia un `RequestListener` per ogni Socket, che legge l'input del Socket e lo gestisce in base al tipo di messaggio letto, esso può essere un comando o un
 messaggio indirizzato ad un altro client o in broadcast.
 Il `RequestListener` inoltre si occupa di scrivere il messaggio all'output serializzandolo, inoltre salva e stampa la lista di utenti connessi al Server, essa viene inviata dal Server insieme alla richiesta di inserire un nome appena viene creato il Socket per la connessione al Client. 
-Il Server esegue vari controlli su ciò che viene scritto dal Client, infatti in caso di errore viene lanciata un'eccezione in base al tipo di errore; oltre a gestire gli errori
-il Server comunica all'utente gli eventi nel Socket salvandosi l'orario e ciò che è accaduto, possono accadere tre avvenimenti: 
+Il Server esegue vari controlli su ciò che viene scritto dal Client, infatti in caso di errore viene lanciata un'eccezione in base al tipo di errore, queste eccezioni sono gestite
+e situate in una cartella nominata `exceptions`, esse vengono scaturite per errori per quanto riguarda l'errore nella digitazione del comando, oppure l'errore per quanto riguarda la digitazione errata del destinatario. Inoltre esse vengono lanciate a causa di errori nella disconnessione, per la necessità che l'utente digiti il nickname e `HandlerException` della quale sono estese tutte le altre eccezioni è quindi un tassello fondamentale per il meccanismo del Server. 
+Oltre a gestire gli errori il Server comunica all'utente gli eventi nel Socket salvandosi l'orario e ciò che è accaduto, possono accadere tre avvenimenti: 
 `Warning` - in caso ci sia un problema serio
 `INFO` - che rappresenta l'informazione di ciò che ha eseguito il Client
 `ERROR` - in caso avvenga un errore da sistemare
