@@ -94,6 +94,8 @@ Oltre a gestire gli errori il Server comunica all'utente gli eventi nel Socket s
 Il Server, appena il Client si connette invia i suoi primi messaggio, ovvero un messaggio di richiesta del nome ed un messaggio contenente la lista di utenti connessi,
 essi come tutti i messaggi inviati da Client e Server vengono gestiti in base al loro tipo da un metodo chiamato `handle()`. I messaggi per essere inviati vengono prima serializzati sia nel caso del Server che nel caso del Client. Per la lettura invece essi effettuano l'operazione inversa quindi deserializzano i messaggi e ne prendono il contenuto.
 Ogni messaggio può essere inviato al Server, ad un altro Client o a tutti i Client connessi, ciò viene gestito deserializzando il messaggio e controllando il destinatario insieme al tipo di messaggio per poi controllarne inoltre il contenuto.
+Quando un messaggio arriva al Server viene eseguito un ciclo per la quale il messaggio viene inviato a chi lo ha inviato e a chi lo deve ricevere, esegue 
+l'invio anche per il mittente poichè egli non può sapere se il messaggio che ha scritto ha il destinatario sbagliato e quindi non se lo può salvare, ma se il Server glielo manda invece è sicuro che sia gestito correttamente.
 # Alcune problematiche  
 
 ## Interruzione di un thread mentre è in corso l’acquisizione da tastiera
