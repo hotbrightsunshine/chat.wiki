@@ -91,7 +91,9 @@ Oltre a gestire gli errori il Server comunica all'utente gli eventi nel Socket s
 `INFO` - che rappresenta l'informazione di ciò che ha eseguito il Client
 `ERROR` - in caso avvenga un errore da sistemare.
 # Meccanismi di smistamento dei messaggi
-Il Server 
+Il Server appena il Client si connete invia il primo messaggio, ovvero un messaggio di richiesta del nome ed un messaggio contenente la lista di utenti connessi,
+essi come tutti i messaggi inviati da Client e Server vengono gestiti in base al loro tipo da un metodo denominato `handle()`. I messaggi per essere inviati vengono prima serializzati sia nel caso del Server che nel caso del Client, per la lettura invece essi effettuano l'operazione inversa, quindi deserializzano i messaggi e ne prendono il contenuto.
+Ogni messaggio può essere inviato al Server, ad un altro Client o a tutti i Client connessi, ciò viene gestito deserializzando il messaggio e controllando il destinatario insieme al tipo di messaggio per poi controllarne inoltre il contenuto.
 # Alcune problematiche  
 
 ## Interruzione di un thread mentre è in corso l’acquisizione da tastiera
