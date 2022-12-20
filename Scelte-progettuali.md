@@ -103,8 +103,7 @@ durante l'implementazione, ci siamo accorti che i nostri casi d'uso non erano ad
 nostra poca destrezza con JavaFx ha fatto si che anche il tempo risultasse un problema ingente, a causa di ciò abbiamo deciso di virare su `Lanterna`: 
 una libreria Java che si interessa di creare delle interfacce testuali.
 La problematica riscontrata con Lanterna è dovuta dalla poca propensione all'aggiornamento di questa libreria, abbiamo riscontrato un problema per quanto
-riguarda la chiusura del terminale in concomitanza con la chiusura della connessione. Abbiamo scoperto come questa problematica fosse comune nelle `issues` 
-del progetto, come altri utenti abbiamo riportato il nostro problema ma abbiamo constatato che parecchi utenti negli anni non hanno ricevuto risposta e 
+riguarda la chiusura del terminale in concomitanza con la chiusura della connessione. Abbiamo scoperto come questa problematica fosse comune nelle [`issues`](https://github.com/mabe02/lanterna/issues/391) del progetto. Come altri utenti abbiamo riportato il nostro problema ma abbiamo constatato che parecchi utenti negli anni non hanno ricevuto risposta e 
 probabilmente nemmeno noi la riceveremo.
 ## Interruzione di un thread mentre è in corso l’acquisizione da tastiera
 
