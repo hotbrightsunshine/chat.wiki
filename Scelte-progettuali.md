@@ -91,13 +91,21 @@ Oltre a gestire gli errori il Server comunica all'utente gli eventi nel Socket s
 `INFO` - che rappresenta l'informazione di ciò che ha eseguito il Client
 `ERROR` - in caso avvenga un errore da sistemare.
 # Meccanismi di smistamento dei messaggi
-Il Server, appena il Client si connette invia i suoi primi messaggio, ovvero un messaggio di richiesta del nome ed un messaggio contenente la lista di utenti connessi,
-essi come tutti i messaggi inviati da Client e Server vengono gestiti in base al loro tipo da un metodo chiamato `handle()`. I messaggi per essere inviati vengono prima serializzati sia nel caso del Server che nel caso del Client. Per la lettura invece essi effettuano l'operazione inversa quindi deserializzano i messaggi e ne prendono il contenuto.
-Ogni messaggio può essere inviato al Server, ad un altro Client o a tutti i Client connessi, ciò viene gestito deserializzando il messaggio e controllando il destinatario insieme al tipo di messaggio per poi controllarne inoltre il contenuto.
-Quando un messaggio arriva al Server viene eseguito un ciclo per la quale il messaggio viene inviato a chi lo ha inviato e a chi lo deve ricevere, esegue 
-l'invio anche per il mittente poichè egli non può sapere se il messaggio che ha scritto ha il destinatario sbagliato e quindi non se lo può salvare, ma se il Server glielo manda invece è sicuro che sia gestito correttamente.
+Il Server, appena il Client si connette, invia i suoi primi messaggi: un messaggio di richiesta del nome ed un messaggio contenente la lista di utenti connessi.
+Questi, come tutti i messaggi inviati da Client e Server, vengono gestiti in base al loro tipo da un metodo chiamato `handle()`. I messaggi per essere inviati vengono prima serializzati sia nel caso del Server che nel caso del Client. Per la lettura invece essi effettuano l'operazione inversa quindi deserializzano i messaggi e ne prendono il contenuto.
+Ogni messaggio può essere inviato al Server, ad un altro Client o a tutti i Client connessi. Ciò viene gestito deserializzando il messaggio e controllando il destinatario insieme al tipo di messaggio, per poi controllarne il contenuto.
+Quando un messaggio arriva al Server viene eseguito un ciclo per il quale il messaggio viene inviato a chi al mittente e al destinatario: viene inviato anche 
+al primo perchè egli non può sapere se il messaggio che ha scritto è corretto. Se invece glielo manda il Server è sicuro che sia corretto e quindi può salvarlo.
 # Alcune problematiche  
-
+Durante la progettazione abbiamo riscontrato varie problematiche, sia nella gestione del tempo che nella programmazione della nostra chat.
+Una delle maggiori problematiche è stata l'implementazione di `JavaFx` all'interno del progetto: inizialmente pensavamo che fosse semplice ma, 
+durante l'implementazione, ci siamo accorti che i nostri casi d'uso non erano adatti al tipo di lavoro che avevamo intenzione di realizzare. La 
+nostra poca destrezza con JavaFx ha fatto si che anche il tempo risultasse un problema ingente, a causa di ciò abbiamo deciso di virare su `Lanterna`: 
+una libreria Java che si interessa di creare delle interfacce testuali.
+La problematica riscontrata con Lanterna è dovuta dalla poca propensione all'aggiornamento di questa libreria, abbiamo riscontrato un problema per quanto
+riguarda la chiusura del terminale in concomitanza con la chiusura della connessione. Abbiamo scoperto come questa problematica fosse comune nelle `issues` 
+del progetto, come altri utenti abbiamo riportato il nostro problema ma abbiamo constatato che parecchi utenti negli anni non hanno ricevuto risposta e 
+probabilmente nemmeno noi la riceveremo.
 ## Interruzione di un thread mentre è in corso l’acquisizione da tastiera
 
 *Divisione del processo client in due Thread: come chiudere il processo durante l’acquisizione da tastiera da parte di un sottoprocesso?* Documentandomi online, questo problema non ha trovato soluzione in quanto l’acquisizione da tastiera è un processo che avviene a livello del sistema operativo. O meglio esprimendosi, non ha una soluzione se si pretende che la conferma di chiusura debba essere ricevuta dal server.
