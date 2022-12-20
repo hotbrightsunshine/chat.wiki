@@ -112,7 +112,7 @@ Come primo atto del progetto ci siamo organizzati per la strutturazione della do
 un diagramma dei casi d'uso comune.
 Con l'implementazione di JavaFx e la successiva di Lanterna, abbiamo denotato una forte discrepanza con i casi d'uso che abbiamo ideato. Infatti il nostro diagramma avrebbe dovuto subire pesanti modifiche ed aggiunte. A causa dei problemi sopracitati abbiamo deciso di attenerci al diagramma iniziale 
 abbandonando queste librerie.
-E' stato dunque più semplice progettare la nostra chat attenendoci al diagramma comune ideato inizialmente, la nostra preventiva strutturazione della 
+E' stato dunque più semplice progettare la nostra chat attenendoci al diagramma comune ideato inizialmente: la nostra preventiva strutturazione della 
 documentazione è stata dunque fondamentale per rispettare i tempi dettati.
 
 
@@ -120,3 +120,4 @@ documentazione è stata dunque fondamentale per rispettare i tempi dettati.
 
 *Divisione del processo client in due Thread: come chiudere il processo durante l’acquisizione da tastiera da parte di un sottoprocesso?* Documentandomi online, questo problema non ha trovato soluzione in quanto l’acquisizione da tastiera è un processo che avviene a livello del sistema operativo. O meglio esprimendosi, non ha una soluzione se si pretende che la conferma di chiusura debba essere ricevuta dal server.
 Se l’utente sta digitando da tastiera, il termine del processo può essere svolto solamente dopo che l’utente ha battuto invio. Una soluzione è questa: il metodo send del client esegue un controllo sull’input da tastiera: se l’utente digita `/stop`, l’esecuzione può fermarsi senza problemi; dopotutto, è il protocollo TCP che si occupa di garantire una avvenuta ricezione del messaggio dal destinatario, per cui il client non ha bisogno di conferme dal server per spegnersi, perché vengono già inviate alla chiusura del Socket.
+
