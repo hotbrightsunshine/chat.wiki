@@ -99,16 +99,21 @@ Quando un messaggio arriva al Server viene eseguito un ciclo per il quale il mes
 al primo perchè egli non può sapere se il messaggio che ha scritto è corretto. Se invece glielo manda il Server è sicuro che sia corretto e quindi può salvarlo.
 # Alcune problematiche
 
-## JavaFx & Lanterna
 Durante la progettazione abbiamo riscontrato varie problematiche, sia nella gestione del tempo che nella programmazione della nostra chat.
+## JavaFx & Lanterna
 Una delle maggiori problematiche è stata l'implementazione di `JavaFx` all'interno del progetto: inizialmente pensavamo che fosse semplice ma, 
 durante l'implementazione, ci siamo accorti che i nostri casi d'uso non erano adatti al tipo di lavoro che avevamo intenzione di realizzare. La 
 nostra poca destrezza con JavaFx non ci ha permesso di rispettare i tempi dettati per la consegna, a causa di ciò abbiamo deciso di provare `Lanterna`: 
 una libreria Java che permette di creare delle interfacce testuali.
 Purtroppo la community di sviluppo non è particolarmente attiva: abbiamo riscontrato problemi per quanto riguarda la chiusura del terminale. La sua chiusura non chiudeva in realtà il programma, né vi era un metodo che consentisse di gestirlo. Abbiamo scoperto come questa problematica fosse comune nelle [`issues`](https://github.com/mabe02/lanterna/issues/391) del progetto. Come altri utenti abbiamo riportato il nostro problema ma abbiamo constatato che parecchi utenti negli anni non hanno ricevuto risposta.
 
-
-
+## Discrepanze con i casi d'uso iniziali
+Come primo atto del progetto ci siamo organizzati per la strutturazione della documentazione, difatti ci siamo riuniti per dar vita ad 
+un diagramma dei casi d'uso comune.
+Con l'implementazione di JavaFx e la successiva di Lanterna, abbiamo denotato una forte discrepanza con i casi d'uso che abbiamo ideato. Infatti il nostro diagramma avrebbe dovuto subire pesanti modifiche ed aggiunte. A causa dei problemi sopracitati abbiamo deciso di attenerci al diagramma iniziale 
+abbandonando queste librerie.
+E' stato dunque più semplice progettare la nostra chat attenendoci al diagramma comune ideato inizialmente, la nostra preventiva strutturazione della 
+documentazione è stata dunque fondamentale per rispettare i tempi dettati.
 
 
 ## Interruzione di un thread mentre è in corso l’acquisizione da tastiera
